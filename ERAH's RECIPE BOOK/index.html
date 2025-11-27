@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ERAH's Recipe Book</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #333;
+            color: #fff;
+        }
+
+        /* HEADER */
+        header {
+            background-color: black;
+            padding: 20px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+
+        .header-container {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .logo {
+            height: 50px; /* smaller logo */
+            width: 50px;
+        }
+
+        /* NAV */
+        nav {
+            display: flex;
+            gap: 20px;
+            padding: 15px;
+            justify-content: center;
+            background-color: white;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: black;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #e67e22;
+        }
+
+        /* SEARCH */
+        .search-box {
+            text-align: center;
+            margin: 20px;
+        }
+
+        .search-box input {
+            padding: 10px;
+            width: 300px;
+            border-radius: 20px;
+            border: none;
+        }
+
+        /* SECTIONS */
+        .section {
+            padding: 40px;
+            text-align: center;
+        }
+
+        /* RECIPE CARDS */
+        .recipe-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .recipe-card {
+            background: white;
+            color: black;
+            padding: 15px;
+            border-radius: 10px;
+            text-align: center;
+            transition: transform 0.3s, box-shadow 0.3s;
+            cursor: pointer;
+            overflow: hidden;
+        }
+
+        .recipe-card:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+        }
+
+        .recipe-card img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin-bottom: 10px;
+        }
+        .ingredients-btn {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 15px;
+    background-color: #e67e22;
+    color: white;
+    text-decoration: none;
+    border-radius: 20px;
+    font-weight: bold;
+    transition: background 0.3s;
+    }
+
+    .ingredients-btn:hover {
+    background-color: #cf6f17;
+    }
+
+        /* FOOTER */
+        footer {
+            background: black;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="header-container">
+        <img src="img/recipe logo.png" class="logo" alt="Logo">
+        <h1>ERAH's RECIPE BOOK</h1>
+    </div>
+    <p style="text-align:center;">Learn How To Cook</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#recipes">Recipes</a>
+    <a href="#best-selling">Best Selling</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<!-- SEARCH -->
+<div class="search-box">
+    <input type="text" id="searchInput" placeholder="Search recipes...">
+</div>
+
+<!-- ABOUT -->
+<section id="about" class="section">
+    <h2>About</h2>
+    <p>ERAH's Recipe Book helps beginners and food lovers learn easy and delicious recipes step by step.</p>
+</section>
+
+<!-- RECIPES -->
+<section id="recipes" class="section">
+    <h2>Recipes</h2>
+    <div class="recipe-grid">
+
+        <div class="recipe-card">
+            <img src="img/spaghetti-bolognese-1-22.jpg" alt="Spaghetti">
+            <h3>Spaghetti</h3>
+            <p>Classic Filipino style spaghetti.</p>
+            <a href="spaghetti.html" class="ingredients-btn">View Ingredients</a>
+        </div>
+
+        <div class="recipe-card">
+            <img src="img/Chicken Adobo.jpg" alt="Chicken Adobo">
+            <h3>Chicken Adobo</h3>
+            <p>Savory soy-garlic chicken.</p>
+            <a href="chicken-adobo.html" class="ingredients-btn">View Ingredients</a>
+        </div>
+
+        <div class="recipe-card">
+            <img src="img/Panckes.jpg" alt="Pancakes">
+            <h3>Pancakes</h3>
+            <p>Fluffy breakfast favorite.</p>
+            <a href="Pancakes.html" class="ingredients-btn">View Ingredients</a>
+        </div>
+
+        <div class="recipe-card">
+            <img src="img/Bicol Express.jpg" alt="Bicol Express">
+            <h3>Bicol Express</h3>
+            <p>Spicy pork cooked in coconut milk and chilies.</p>
+            <a href="Bicol Express.html" class="ingredients-btn">View Ingredients</a>
+        </div>
+
+        <div class="recipe-card">
+            <img src="img/Sinigang na Baboy.jpg" alt="Sinigang na Baboy">
+            <h3>Sinigang na Baboy</h3>
+            <p>Sour pork soup with vegetables.</p>
+            <a href="Sinigang na Baboy.html" class="ingredients-btn">View Ingredients</a>
+        </div>
+
+        <div class="recipe-card">
+            <img src="img/kare-kare.jpg" alt="Kare-Kare">
+            <h3>Kare-Kare</h3>
+            <p>Peanut stew with oxtail and vegetables.</p>
+            <a href="Kare-Kare.html" class="ingredients-btn">View Ingredients</a>
+        </div>
+
+        <div class="recipe-card">
+            <img src="img/Lechon Paksiw.jpg" alt="Lechon Paksiw">
+            <h3>Lechon Paksiw</h3>
+            <p>Leftover lechon cooked in sweet savory sauce.</p>
+            <a href="Lechon Paksiw.html" class="ingredients-btn">View Ingredients</a>
+        </div>
+
+        <div class="recipe-card">
+            <img src="img/Pinakbet.jpg" alt="Pinakbet">
+            <h3>Pinakbet</h3>
+            <p>Mixed vegetables with bagoong.</p>
+            <a href="Panakbet.html" class="ingredients-btn">View Ingredients</a>
+        </div>
+
+        <!-- Street Food -->
+        <div class="recipe-card">
+            <img src="img/Kwek-Kwek.jpg" alt="Kwek-Kwek">
+            <h3>Kwek-Kwek</h3>
+            <p>Deep-fried quail eggs coated in orange batter.</p>
+            <a href="Kwek-Kwek.html" class="ingredients-btn">View Ingredients</a>
+        </div>
+
+        <div class="recipe-card">
+            <img src="img/Isaw.jpg" alt="Isaw">
+            <h3>Isaw</h3>
+            <p>Grilled chicken intestines marinated and barbecued.</p>
+            <a href="Isaw.html" class="ingredients-btn">View Ingredients</a>
+        </div>
+
+        <div class="recipe-card">
+            <img src="img/Fishball.jpg" alt="Fish Balls">
+            <h3>Fish Balls</h3>
+            <p>Fried fish balls served with sweet and spicy sauce.</p>
+            <a href="Fishball.html" class="ingredients-btn">View Ingredients</a>
+        </div>
+
+        <div class="recipe-card">
+            <img src="img/Banana Cue.jpg" alt="Banana Cue">
+            <h3>Banana Cue</h3>
+            <p>Caramelized saba bananas skewered and deep-fried.</p>
+            <a href="Banana Cue.html" class="ingredients-btn">View Ingredients</a>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- BEST SELLING -->
+<section id="best-selling" class="section">
+    <h2>Best Selling</h2>
+    <div class="recipe-grid">
+
+        <div class="recipe-card">
+            <img src="img/Chicken Adobo.jpg" alt="Chicken Adobo">
+            <h3>Chicken Adobo</h3>
+            <p>Top customer favorite for its rich savory flavor.</p>
+        </div>
+
+        <div class="recipe-card">
+            <img src="img/Bicol Express.jpg" alt="Bicol Express">
+            <h3>Bicol Express</h3>
+            <p>Popular for its spicy and creamy taste.</p>
+        </div>
+
+        <div class="recipe-card">
+            <img src="img/Kwek-Kwek.jpg" alt="Kwek-Kwek">
+            <h3>Kwek-Kwek</h3>
+            <p>Best-selling street snack loved by many.</p>
+        </div>
+
+        <div class="recipe-card">
+            <img src="img/Fishball.jpg" alt="Fish Balls">
+            <h3>Fish Balls</h3>
+            <p>Everyone loves this crispy snack with sauce.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section">
+    <h2>Contact</h2>
+    <p>Email: erahmaeambe30@gmail.com</p>
+    <p>Contact No. 09754314870</p>
+</section>
+
+<footer>
+    <p>© 2025 ERAH's Recipe Book | All Rights Reserved</p>
+</footer>
+
+<!-- SEARCH FUNCTIONALITY -->
+<script>
+const searchInput = document.getElementById('searchInput');
+const recipeCards = document.querySelectorAll('.recipe-card');
+
+searchInput.addEventListener('keyup', function() {
+    const filter = searchInput.value.toLowerCase();
+
+    recipeCards.forEach(card => {
+        const text = card.textContent.toLowerCase();
+        if(text.includes(filter)) {
+            card.style.display = '';
+        } else {
+            card.style.display = 'none';
+        }
+    });
+});
+</script>
+
+</body>
+</html>
